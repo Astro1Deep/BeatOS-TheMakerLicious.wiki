@@ -1,18 +1,18 @@
 ### 🎛️ BeatOS // The System
 *Edition: The MakerLicious*
 
-* **[🏠 Inicio / Home](Home.md)**
-* **[🚀 1. Instalación y Puesta en Marcha](01-Instalacion-y-Puesta-en-Marcha.md)**
-* **[📁 2. Organización MicroSD para MPC](02-Organizacion-MicroSD-para-MPC.md)**
-* **[🎹 3. Taxonomía y Detección de Audio](03-Taxonomia-y-Deteccion-de-Audio.md)**
-* **[🔍 4. Auditoría de Proyectos MPC (.xpj)](04-Auditoria-de-Proyectos-MPC-(xpj).md)**
-* **[📦 5. Expansiones Oficiales Akai](05-Expansiones-Oficiales-Akai.md)**
-* **[🌐 6. Catálogo Web y Audio Player](06-Catalogo-Web-y-Audio-Player.md)**
-* **[📊 7. Consultas Avanzadas SQLite](07-Consultas-Avanzadas-SQLite.md)**
-* **[🎛️ 8. Universal Beatmaker Rack & Multi-Sampler](08-Universal-Hardware-Beatmaker-Rack-(MPC-Maschine-SP404-PO33).md)**
-* **[🕹️ 9. Pocket Operator PO-33 Studio & FSK Modem](09-Pocket-Operator-PO-33-KO-Studio-y-FSK-Modem.md)**
-* **[🌐 10. Manual Bilingüe (ES / EN)](10-Manual-Bilingue-y-Selector-de-Idioma-(ES-EN).md)**
-* **[🔌 11. Auto-Reconocimiento y Onboarding de Discos](11-Auto-Reconocimiento-y-Onboarding-de-Discos.md)**
+* **[🏠 Inicio / Home](https://github.com/Astro1Deep/mpc-sample-database/wiki/Home)**
+* **[🚀 1. Instalación y Puesta en Marcha](https://github.com/Astro1Deep/mpc-sample-database/wiki/01-Instalacion-y-Puesta-en-Marcha)**
+* **[📁 2. Organización MicroSD para MPC](https://github.com/Astro1Deep/mpc-sample-database/wiki/02-Organizacion-MicroSD-para-MPC)**
+* **[🎹 3. Taxonomía y Detección de Audio](https://github.com/Astro1Deep/mpc-sample-database/wiki/03-Taxonomia-y-Deteccion-de-Audio)**
+* **[🔍 4. Auditoría de Proyectos MPC (.xpj)](https://github.com/Astro1Deep/mpc-sample-database/wiki/04-Auditoria-de-Proyectos-MPC-%28xpj%29)**
+* **[📦 5. Expansiones Oficiales Akai](https://github.com/Astro1Deep/mpc-sample-database/wiki/05-Expansiones-Oficiales-Akai)**
+* **[🌐 6. Catálogo Web y Audio Player](https://github.com/Astro1Deep/mpc-sample-database/wiki/06-Catalogo-Web-y-Audio-Player)**
+* **[📊 7. Consultas Avanzadas SQLite](https://github.com/Astro1Deep/mpc-sample-database/wiki/07-Consultas-Avanzadas-SQLite)**
+* **[🎛️ 8. Universal Beatmaker Rack & Multi-Sampler](https://github.com/Astro1Deep/mpc-sample-database/wiki/08-Universal-Hardware-Beatmaker-Rack-%28MPC-Maschine-SP404-PO33%29)**
+* **[🕹️ 9. Pocket Operator PO-33 Studio & FSK Modem](https://github.com/Astro1Deep/mpc-sample-database/wiki/09-Pocket-Operator-PO-33-KO-Studio-y-FSK-Modem)**
+* **[🌐 10. Manual Bilingüe (ES / EN)](https://github.com/Astro1Deep/mpc-sample-database/wiki/10-Manual-Bilingue-y-Selector-de-Idioma-%28ES-EN%29)**
+* **[🔌 11. Auto-Reconocimiento y Onboarding de Discos](https://github.com/Astro1Deep/mpc-sample-database/wiki/11-Auto-Reconocimiento-y-Onboarding-de-Discos)**
 
 ---
 
